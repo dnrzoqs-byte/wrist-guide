@@ -1,0 +1,50 @@
+:root{color-scheme:light;--bg:#ffffff;--ink:#1c1c1a;--sub:#5c5b56;--line:#dfded9;--link:#0a5a86;--blank:#8a5a00}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#151514;--ink:#edece8;--sub:#a8a69f;--line:#383733;--link:#8fc6e8;--blank:#e2b45c}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:hidden}
+main{max-width:688px;margin:0 auto;padding:clamp(36px,7vw,72px) 20px 80px}
+h1{font-size:clamp(29px,6.4vw,40px);line-height:1.25;letter-spacing:-.02em;font-weight:750;margin:0 0 22px}
+h2{font-size:22px;line-height:1.4;letter-spacing:-.01em;font-weight:700;margin:0 0 12px}
+h3{font-size:16px;line-height:1.5;font-weight:650;margin:22px 0 6px}
+section{border-top:1px solid var(--line);padding:32px 0 30px}
+p{margin:0 0 14px}
+p:last-child,ul:last-child,ol:last-child,.copy:last-child{margin-bottom:0}
+ul,ol{margin:0 0 14px;padding-left:1.2em}
+li{margin:0 0 8px}
+li::marker{color:var(--sub)}
+b{font-weight:650}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
+.nb{white-space:nowrap}
+.lead{font-size:18px}
+.top{margin-bottom:34px}
+.note{color:var(--sub);font-size:15px;line-height:1.65}
+.todo{margin:24px 0 16px;padding-left:1.3em}
+.todo li{margin:0 0 14px;padding-left:.15em}
+.todo a{font-weight:650}
+.todo span{display:block;color:var(--sub);font-size:16px;line-height:1.6}
+.go{display:inline-block;padding:9px 0}
+.copy{border:1px solid var(--line);border-radius:8px;margin:0 0 16px}
+.copy header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 6px 4px 16px;border-bottom:1px solid var(--line);font-size:15px;color:var(--sub)}
+.copy pre{margin:0;padding:14px 16px 16px;font:inherit;font-size:16px;line-height:1.75;white-space:pre-wrap}
+button{font:inherit;font-size:15px;color:var(--ink);background:none;border:0;border-radius:6px;min-height:44px;min-width:64px;padding:0 12px;cursor:pointer;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+button:focus-visible,a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.55;margin:4px 0 14px}
+th,td{text-align:left;vertical-align:top;padding:11px 12px 11px 0;border-bottom:1px solid var(--line)}
+th{font-weight:650}
+thead th{color:var(--sub);font-weight:500;font-size:15px}
+tr>:last-child{padding-right:0}
+
+/* 제품 페이지 견본 */
+.flag{font-size:15px;line-height:1.6;color:var(--sub);border-bottom:1px solid var(--line);padding:0 0 16px;margin:0 0 30px}
+.b{color:var(--blank);border-bottom:1px dashed currentColor}
+.buy{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px}
+.buy span{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border:1px solid var(--ink);border-radius:8px;font-weight:600;font-size:16px}
+.ph{display:grid;place-items:center;border:1px dashed var(--line);border-radius:8px;color:var(--sub);font-size:15px;line-height:1.55;text-align:center;padding:16px;aspect-ratio:16/10;margin:0 0 16px}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 16px}
+.trio .ph{aspect-ratio:3/4;margin:0;padding:8px}
+.spec th{width:8.2em;color:var(--sub);font-weight:500}
+dl{margin:0}
+dt{font-weight:650;margin:0 0 4px}
+dd{margin:0 0 18px}
+dd:last-child{margin-bottom:0}
